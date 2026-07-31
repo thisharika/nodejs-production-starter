@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-production-starter",
+  "version": "1.0.0",
+  "description": "A production-ready Node.js + Express.js starter template with security, logging, authentication, testing, Docker, CI/CD, and best practices built in.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thisharika/nodejs-production-starter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thisharika/nodejs-production-starter/issues"
+  },
+  "homepage": "https://github.com/thisharika/nodejs-production-starter#readme"
+}
