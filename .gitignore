@@ -1,5 +1,6 @@
 # macOS
 .DS_Store
+src/.DS_Store
 
 # Environment files
 .env
