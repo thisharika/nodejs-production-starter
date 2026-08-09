@@ -4,6 +4,7 @@
   "description": "A production-ready Node.js + Express.js starter template with security, logging, authentication, testing, Docker, CI/CD, and best practices built in.",
   "main": "index.js",
   "scripts": {
+    "start": "node src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/thisharika/nodejs-production-starter/issues"
   },
-  "homepage": "https://github.com/thisharika/nodejs-production-starter#readme"
+  "homepage": "https://github.com/thisharika/nodejs-production-starter#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
